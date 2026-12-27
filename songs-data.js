@@ -1,0 +1,336 @@
+window.SONGS_DATA = [
+  // Introit
+  {
+    title: "Awit Pambungad sa Mabuting Balita sa Panahon ng Kuwaresma (1)",
+    section: "Introit",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 197,
+  },
+  {
+    title: "Awit Pambungad sa Mabuting Balita sa Panahon ng Kuwaresma (2)",
+    section: "Introit",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 198,
+  },
+  {
+    title: "Pambungad na Awit",
+    section: "Introit",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 1,
+  },
+  {
+    title: "Bayang Magiliw sa Diyos",
+    section: "Introit",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 5,
+  },
+  {
+    title: "Halina, Lumapit sa Akin",
+    section: "Introit",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 9,
+  },
+
+  // Kyrie
+  {
+    title: "Panginoon, Kaawaan Mo Kami (Misa Delgado)",
+    section: "Kyrie",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 71,
+  },
+  {
+    title: "Panginoon, Kaawaan Mo Kami",
+    section: "Kyrie",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 14,
+  },
+
+  // Gloria
+  {
+    title: "Gloria (Papal Mass World Youth Day)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 94,
+  },
+  {
+    title: "Gloria (Misa ng Santo Nino de Pandacan)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 96,
+  },
+  {
+    title: "Maluwalhati",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 99,
+  },
+  {
+    title: "Luwalhati sa Diyos (Misa Delgado)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 100,
+  },
+  {
+    title: "Luwalhati sa Diyos",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 102,
+  },
+  {
+    title: "Papuri sa Diyos (Birhen Maria Mass)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 108,
+  },
+  {
+    title: "Glory to God (Light from Light)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 112,
+  },
+  {
+    title: "Glory to God (Mass of St. Francis of Assisi)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 114,
+  },
+  {
+    title: "Glory to God (Mass of Christ the Savior)",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 120,
+  },
+  {
+    title: "Papuri sa Diyos",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 18,
+  },
+  {
+    title: "Luwalhati sa Diyos sa Kaitaasan",
+    section: "Gloria",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 22,
+  },
+
+  // Alleluia
+  {
+    title: "Aleluya (Misa Delgado)",
+    section: "Alleluia",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 171,
+  },
+  {
+    title: "Alleluia 1",
+    section: "Alleluia",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 194,
+  },
+  {
+    title: "Bersikulo 1",
+    section: "Alleluia",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 200,
+  },
+  {
+    title: "Gospel Acclamation 1",
+    section: "Alleluia",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 203,
+  },
+  {
+    title: "Aleluya, Wikain Mo",
+    section: "Alleluia",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 29,
+  },
+
+  // Offertory
+  {
+    title: "Tanggapin Mo, Poon",
+    section: "Offertory",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 36,
+  },
+  {
+    title: "Unang Alay",
+    section: "Offertory",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 40,
+  },
+
+  // Sanctus
+  {
+    title: "Santo (Misa Delgado)",
+    section: "Sanctus",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 270,
+  },
+  {
+    title: "Santo (Pastorela)",
+    section: "Sanctus",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 278,
+  },
+  {
+    title: "Santo, Santo, Santo",
+    section: "Sanctus",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 286,
+  },
+  {
+    title: "Santo, Santo, Santo Panginoon",
+    section: "Sanctus",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 48,
+  },
+
+  // Pater Noster / Amen
+  {
+    title: "Dakilang Amen 1",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 317,
+  },
+  {
+    title: "Dakilang Amen 7",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 318,
+  },
+  {
+    title: "Amen",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 320,
+  },
+  {
+    title: "Great Amen",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 323,
+  },
+  {
+    title: "Ama Namin",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 54,
+  },
+  {
+    title: "Sapagka't Sa'yo ang Kaharian",
+    section: "Pater Noster",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 56,
+  },
+
+  // Agnus Dei
+  {
+    title: "Kordero ng Diyos (1)",
+    section: "Agnus Dei",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 362,
+  },
+  {
+    title: "Kordero ng Diyos (2)",
+    section: "Agnus Dei",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 370,
+  },
+  {
+    title: "Kordero ng Diyos",
+    section: "Agnus Dei",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 60,
+  },
+
+  // Communio
+  {
+    title: "Come to the Banquet of God (Dwells God)",
+    section: "Communio",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 44,
+  },
+  {
+    title: "Memorare (Communion Song for Mama Mary)",
+    section: "Communio",
+    composer: "",
+    pdfSource: "Filipino Music Sheet.pdf",
+    page: 642,
+  },
+  {
+    title: "Panginoon, Aking Tanglaw",
+    section: "Communio",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 66,
+  },
+  {
+    title: "Sa Piging ng Panginoon",
+    section: "Communio",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 71,
+  },
+  {
+    title: "Awit ng Paghahangad",
+    section: "Communio",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 76,
+  },
+
+  // Recessional / Marian
+  {
+    title: "Humayo't Ihayag",
+    section: "Recessional",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 84,
+  },
+  {
+    title: "Stella Maris",
+    section: "Marian",
+    composer: "",
+    pdfSource: "Filipino Songbook.pdf",
+    page: 91,
+  },
+];
